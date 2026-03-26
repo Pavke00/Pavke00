@@ -1,16 +1,40 @@
-## Hi there 👋
+# 👋 Hi, I'm Lovro Pavković
 
-<!--
-**Pavke00/Pavke00** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science student
 
-Here are some ideas to get you started:
+I am currently building my programming skills and looking for opportunities
+to gain real experience through internships and student jobs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📫 Email: [lovropavk@gmail.com](mailto:lovropavk@gmail.com)
+
+---
+
+## 💻 Skills
+
+* Basics of C
+* Basics of C++
+* Basic Linux usage
+* GitHub
+* Creating simple web pages with the help of AI tools
+
+---
+
+## 🌐 Web Project
+
+**Valencia Kennel website**
+A simple responsive website project created as practice.
+
+🔗 https://valencia-kennel.lovable.app/
+
+---
+
+## 📚 Currently learning
+
+* problem solving and algorithms
+* deeper understanding of C programming
+* practical software development skills
+* fundamentals of web development
+
+---
+
+⭐ Motivated to learn, improve and work on real-world projects.
