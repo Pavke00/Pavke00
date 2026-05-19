@@ -19,15 +19,6 @@ to gain real experience through internships and student jobs.
 
 ---
 
-## 🌐 Web Project
-
-**Valencia Kennel website**
-A simple responsive website project created as practice.
-
-🔗 https://valencia-kennel.lovable.app/
-
----
-
 ## 📚 Currently learning
 
 * problem solving and algorithms
